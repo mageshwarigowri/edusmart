@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  /* 2. Configure Inter as your primary global sans font */
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  /* 3. Register your clean custom brand color palette */
+  --color-brand: #E59B33;
+  --color-brand-light: #FDF6EC; 
+}
+
+/* 4. Global Core Resets */
+body {
+  margin: 0;
+  background-color: #F9FAFB; /* Standard gray-50 background for the layout */
+  color: #1F2937;            /* Standard gray-800 typography baseline */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 5. Clear application workspace boundaries */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
