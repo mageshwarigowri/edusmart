@@ -7,4 +7,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base: '/edusmart/', // 👈 Add your exact GitHub repository name here enclosed in slashes
 })
